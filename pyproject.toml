@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 tfoerst3r <32761865+tfoerst3r@users.noreply.github.com>
+#
+# SPDX-License-Identifier: CC0-1.0
+
+[project]
+name = "bbb"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "tfoerst3r",email = "32761865+tfoerst3r@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "bbb", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.15.9,<0.16.0)",
+    "pytest (>=9.0.3,<10.0.0)"
+]
